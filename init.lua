@@ -43,6 +43,8 @@ load_sources({
   "base.1-options",
   "base.2-lazy",
   "base.3-autocmds", -- critical stuff, don't change the execution order.
+  "plugins.custom.rnvimr",
+  "plugins.custom.transparent",
 })
 load_colorscheme(vim.g.default_colorscheme)
 load_sources_async({ "base.4-mappings" })

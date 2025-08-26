@@ -4,7 +4,7 @@
 -- ----------------------------------------
 
 -- Theme
-vim.g.default_colorscheme = "eldritch"
+vim.g.default_colorscheme = "astrodark"
 
 -- Options --------------------------------------------------------------------
 vim.opt.breakindent = true -- Wrap indent to match  line start.
@@ -84,3 +84,11 @@ vim.g.notifications_enabled = true -- Enable notifications.
 vim.g.semantic_tokens_enabled = true -- Enable lsp semantic tokens at start.
 vim.g.url_effect_enabled = true -- Highlight URLs with an underline effect.
 
+
+-- Customs --------------------------------------------------------------------
+
+-- Enable ranger integration
+vim.g.rnvimr_enable_ex = 1       -- Enable :Rnvimr command
+vim.g.rnvimr_enable_picker = 1   -- Replace netrw with rnvimr when opening directories
+vim.g.rnvimr_draw_border = 1     -- Add a nice border around floating window
+vim.g.rnvimr_hide_gitignore = 1  -- Hide .gitignored files
