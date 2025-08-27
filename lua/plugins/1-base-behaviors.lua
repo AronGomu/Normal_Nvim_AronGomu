@@ -541,12 +541,14 @@ return {
   --  https://github.com/andymass/vim-matchup
   {
     "andymass/vim-matchup",
-    event = "User BaseFile",
+    event = "BufReadPost",
     config = function()
-      vim.g.matchup_matchparen_deferred = 1   -- work async
-      vim.g.matchup_matchparen_offscreen = {} -- disable status bar icon
+      vim.g.matchup_matchparen_enabled = 1
+      vim.g.matchup_matchparen_deferred = 1   -- async highlight
+      vim.g.matchup_matchparen_offscreen = {} -- disable statusline messages
     end,
   },
+
 
   --  hop.nvim [go to word visually]
   --  https://github.com/smoka7/hop.nvim
